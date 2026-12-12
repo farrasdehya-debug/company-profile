@@ -78,9 +78,6 @@
                     <a href="{{ route('teachers.index') }}"
                        class="relative px-4 py-2 rounded-lg font-medium text-sm transition-all {{ request()->routeIs('teachers.*') ? 'bg-emerald-600 text-white font-semibold shadow-md shadow-emerald-600/25' : 'text-slate-700 hover:text-emerald-600 hover:bg-slate-50' }}">
                         3. Direktori Guru
-                        <span class="inline-flex items-center justify-center px-1.5 py-0.5 ml-1 text-[10px] font-bold {{ request()->routeIs('teachers.*') ? 'bg-emerald-800 text-white' : 'bg-emerald-100 text-emerald-700' }} rounded-full">
-                            10
-                        </span>
                     </a>
 
                     <!-- Menu 4: Kontak -->
@@ -93,6 +90,12 @@
                     <a href="{{ route('contact') }}#ppdb"
                        class="ml-3 inline-flex items-center justify-center px-4 py-2 text-sm font-semibold text-white bg-amber-500 hover:bg-amber-600 rounded-lg shadow-sm hover:shadow transition-all">
                         Daftar PPDB
+                    </a>
+
+                    <!-- Login Admin Button -->
+                    <a href="{{ route('login') }}"
+                       class="ml-2 inline-flex items-center justify-center px-4 py-2 text-sm font-semibold text-emerald-700 bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 rounded-lg transition-all">
+                        Login Admin
                     </a>
                 </div>
 
@@ -115,10 +118,13 @@
                     2. Tentang Kami
                 </a>
                 <a href="{{ route('teachers.index') }}" class="px-4 py-2.5 rounded-lg text-sm font-medium {{ request()->routeIs('teachers.*') ? 'bg-emerald-600 text-white font-semibold' : 'text-slate-700 hover:bg-slate-50' }}">
-                    3. Direktori Guru (10 Data)
+                    3. Direktori Guru
                 </a>
                 <a href="{{ route('contact') }}" class="px-4 py-2.5 rounded-lg text-sm font-medium {{ request()->routeIs('contact') ? 'bg-emerald-50 text-emerald-700 font-semibold' : 'text-slate-700 hover:bg-slate-50' }}">
                     4. Kontak
+                </a>
+                <a href="{{ route('login') }}" class="px-4 py-2.5 rounded-lg text-sm font-semibold text-emerald-700 bg-emerald-50 hover:bg-emerald-100">
+                    Login Admin
                 </a>
             </div>
         </div>

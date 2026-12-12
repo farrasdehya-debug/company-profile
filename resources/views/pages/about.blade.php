@@ -25,7 +25,7 @@
                 Tumbuh Bersama Dedikasi Menyiapkan Generasi Rabbani Sejak 2012
             </h2>
             <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
-                SDIT Nurhanifa didirikan pada tahun 2012 di bawah naungan Yayasan Nurhanifa Bina Insani dengan tekad mendirikan lembaga pendidikan dasar Islam terpadu yang memadukan keunggulan sains teknologi modern dan keluhuran adab Islami.
+                SDIT Nurhanifa didirikan pada tahun 2012 di bawah naungan Yayasan Nurhanifa Mandiri dengan tekad mendirikan lembaga pendidikan dasar Islam terpadu yang memadukan keunggulan sains teknologi modern dan keluhuran adab Islami.
             </p>
             <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
                 Selama lebih dari satu dekade, sekolah ini telah meraih status <strong>Akreditasi A (Unggul)</strong> dari Badan Akreditasi Nasional, mencetak ratusan alumni yang melanjutkan pendidikan ke pesantren-pesantren terkemuka dan sekolah menengah unggulan di seluruh Indonesia.
@@ -148,7 +148,7 @@
     <div class="mt-12 text-center">
         <a href="{{ route('teachers.index') }}"
            class="inline-flex items-center gap-2 px-6 py-3.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm rounded-xl shadow-md transition-all">
-            <span>Kunjungi Menu 3: Direktori Guru (10 Data)</span>
+            <span>Kunjungi Menu 3: Direktori Guru</span>
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
             </svg>

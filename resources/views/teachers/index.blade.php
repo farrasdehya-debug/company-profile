@@ -82,7 +82,7 @@
     </div>
 </section>
 
-<!-- Teachers Grid Section (Minimal 10 Data Wajib Tampil Rapi) -->
+<!-- Teachers Grid Section -->
 <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
     @if($teachers->isEmpty())
         <div class="bg-white rounded-2xl border border-slate-200 p-12 text-center max-w-lg mx-auto">
